@@ -1,0 +1,9 @@
+/*
+
+img { max-width: 100%;}
+ we don´t usually use height so not 
+to lose the proportions, so we keep the default
+value which is auto*/
+
+
+body {background-color: palevioletred;}
